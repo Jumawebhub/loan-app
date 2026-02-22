@@ -1,0 +1,7 @@
+Analyzing Loan_application-master...                            
+
+   info - The import of 'package:flutter/rendering.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\ui\create_account\create_account.dart:3:8 - unnecessary_import
+warning - The operand can't be 'null', so the condition is always 'true' - lib\ui\create_account\create_account.dart:142:37 - unnecessary_null_comparison
+   info - The import of 'package:flutter/rendering.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\ui\login\login.dart:3:8 - unnecessary_import
+warning - The operand can't be 'null', so the condition is always 'true' - lib\ui\login\login.dart:152:36 - unnecessary_null_comparison
+
